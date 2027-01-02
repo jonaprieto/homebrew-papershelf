@@ -1,6 +1,6 @@
 cask "papershelf" do
-  version "1.23.1"
-  sha256 "6f81fc2b86f4dfea79ab5b0e33b0a145934af2967a064225f17b72f0846abbd9"
+  version "1.24.0"
+  sha256 "3db7d9ece4792dc74a770e2ccdde0e0c47988c5f35b72d809ce0fa135362ab01"
 
   url "https://github.com/jonaprieto/papershelf/releases/download/v#{version}/PaperShelf-#{version}.dmg"
   name "PaperShelf"
